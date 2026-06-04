@@ -26,3 +26,4 @@ C:\Users\harisnaseer\OneDrive\Desktop\.Net T3\C#\T3\obj\Debug\net8.0\refint\T3.d
 C:\Users\harisnaseer\OneDrive\Desktop\.Net T3\C#\T3\obj\Debug\net8.0\T3.pdb
 C:\Users\harisnaseer\OneDrive\Desktop\.Net T3\C#\T3\obj\Debug\net8.0\T3.genruntimeconfig.cache
 C:\Users\harisnaseer\OneDrive\Desktop\.Net T3\C#\T3\obj\Debug\net8.0\ref\T3.dll
+C:\Users\harisnaseer\OneDrive\Desktop\.Net T3\C#\T3\obj\Debug\net8.0\T3.sourcelink.json

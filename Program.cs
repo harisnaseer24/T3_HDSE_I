@@ -117,14 +117,16 @@
 
 //Multidimensional Arrays (Array inside an array) 2D, 3D etc...
 //
-int[,] TopMarks =
-{
-    { 88, 89},
-    { 92, 98},
-    { 78, 87},
-    { 99, 100}
+//using System.Collections;
 
-};
+//int[,] TopMarks =
+//{
+//    { 88, 89},
+//    { 92, 98},
+//    { 78, 87},
+//    { 99, 100}
+
+//};
 //[4,2]
 
 //Console.WriteLine(TopMarks[1,1]);
@@ -566,35 +568,386 @@ int[,] TopMarks =
 
 //using System.Collections;
 //Dictionaries (Generics)
-Dictionary<string, string> user = new Dictionary<string, string>();
+//Dictionary<string, string> user = new Dictionary<string, string>();
 
 
 
 
-user.Add("username", "harisnaseer24");
-user.Add("email", "harisnaseer24@gmail.com");
-user.Add("pass", "abcdefghij");
-user.Add("role", "admin");
-user.Add("image", "harisnaseer.jpg");
+//user.Add("username", "harisnaseer24");
+//user.Add("email", "harisnaseer24@gmail.com");
+//user.Add("pass", "abcdefghij");
+//user.Add("role", "admin");
+//user.Add("image", "harisnaseer.jpg");
 
 
-//user.Remove("image");
-Console.WriteLine(user["role"]);
+////user.Remove("image");
+//Console.WriteLine(user["role"]);
 
-foreach (var item in user)
+//foreach (var item in user)
+//{
+
+//    string[] test = (item.ToString()).Split(",");// ["[username" ," harisnaseer24]"]
+
+//    string key = test[0].Trim('[');
+
+//    string value = test[1].Trim(']');
+//    //Console.WriteLine(key);
+//    //Console.WriteLine(value);
+//    Console.WriteLine($"The property is : {key} and  value is : {value}");//interpolation
+
+//}
+
+
+
+//Hashtables (Non generic)(no fixed datatype)
+
+
+
+//Hashtable user = new Hashtable();
+
+//dfjkd = 6234@#$!,jhsfkdhfkshfsjdhf  -- algorithm (Hashing Algorithm  blowfish,md5, hS256, r256)
+
+
+
+//user.Add("username", "harisnaseer24");
+//user.Add("email", "harisnaseer24@gmail.com");
+//user.Add("pass", 54544454544);
+//user.Add("isadmin", true);
+//user.Add(2.45, "harisnaseer.jpg");
+
+//Console.WriteLine(user[2.45]);
+//Console.WriteLine(user);
+//user.Remove(2.45);
+
+
+//user.Contains(2.45);//true
+
+//user.ContainsValue("harisnaseer24");//true
+
+////Console.WriteLine(user["role"]);
+///
+
+//foreach (DictionaryEntry item in user)
+//{
+//    Console.WriteLine(item.Key + " : " + item.Value);
+//}
+
+
+
+//Console.WriteLine(user.GetHashCode());
+
+
+
+
+//ArrayList (Non Generic)(no fixed datatype)
+
+//ArrayList Cars = new ArrayList();
+
+//Cars.Add("Honda civic");
+//Cars.Add("Honda Accord");
+//Cars.Add("Toyota Camry");
+//Cars.Add("toyota Fortuner");
+//Cars.Add(240900);
+//Cars.Add(0.24f);
+//Cars.Add(true);
+
+//Cars.Remove("Toyota vitz");
+//Cars.RemoveAt(3);
+
+//Console.WriteLine(Cars.Contains("Toyota Revo"));
+//Cars.Insert(1, "Toyota Revo");
+//Console.WriteLine(Cars.Contains("Toyota Revo"));
+//Cars.RemoveRange(0, 2);
+//Cars.Clear();
+//Console.WriteLine(Cars.Contains("Toyota Revo"));
+
+//Console.WriteLine(Cars[4]);
+//foreach (var car in Cars)
+//{
+//    Console.WriteLine(car);
+//}
+
+
+//String Methods
+
+//using System.Collections;
+//string test = """{ "name": "John Doe"}""";
+
+//Console.WriteLine(test);
+//string test = "we are  Learning \"C#\"";
+//string test2 = $"we are {{ asdsad}} ";
+
+
+//Console.WriteLine(test2);
+//test = test.Replace("Learning", "Mastering");
+//Console.WriteLine(test.Replace("Learning", "Mastering"));
+//Console.WriteLine(test);
+//Console.WriteLine(test.Replace("C#", "Java"));
+
+//string email = "hdkjhdkjhkhf";
+//int age = 75;
+
+//login start
+//jmhjhj
+//login end
+
+
+//CODING Best Practices
+
+//Indentation(Readable by using spaces and new lines) 
+// Comments //Sir yahan switch case shuru kia ha
+// Meaningful identifiers (variable names)
+// errors (exception handling) 
+// less repeatation
+
+
+//int a=1; 
+//a=a + 1;
+//if (a == 1) 
+//{ 
+//    a = 2; 
+//} else if () 
+//{ 
+
+//} else {
+
+//}
+
+//Objects and Classes
+
+//int age = 0;
+
+//Aeroplane Boeing707 = new Aeroplane();//default constructor
+//Boeing707.takeOff();
+
+
+
+//Boeing707.takeOff();
+//Boeing707.Name = "Boeing707";
+//Boeing707.land();
+
+////Boeing707.Name = "Boeing 707";
+////Boeing707.takeOff();
+////Console.WriteLine(Boeing707.AirLine);
+
+//Aeroplane f16 = new Aeroplane("PAF");
+//Console.WriteLine(f16.AirLine);
+//f16.takeOff();
+//f16.land();
+
+
+//Aeroplane f17 = new Aeroplane("PAF","F17-Thunder",2,2,"10000hp");
+//f17.takeOff();
+//f17.land();
+//f17.showAircraftDetails();
+
+
+
+//public class Aeroplane
+//{
+//    public string? AirLine;// nullable
+//    public string? Name;
+//    public int Seats;
+//    public int Crew;
+//    public string? Power;
+
+
+//    //    //Constructor
+
+//    //    // class name
+//    //    // public
+//    //    // no return type
+
+//    //    //Default constructor
+//    public Aeroplane()
+//    {
+//        this.AirLine = "Not specified";
+//        this.Name = "unknown";
+//        this.Seats = 0;
+//        this.Crew = 0;
+//        this.Power = null;
+//    }
+
+//    //parameterized constructor
+//    public Aeroplane(string AirLine)
+//    {
+//        this.AirLine = AirLine;
+//        this.Name = "unknown";
+//        this.Seats = 0;
+//        this.Crew = 0;
+//        this.Power = null;
+//    }
+
+//    ////Paremeterized constructor (Overloading)
+//    public Aeroplane(string ALine, string name, int seat, int crew, string pow)
+//    {
+//        this.AirLine = ALine;
+//        this.Name = name;
+//        this.Seats = seat;
+//        this.Crew = crew;
+//        this.Power = pow;
+//    }
+
+//    public void takeOff()
+//{
+//    Console.WriteLine($"{this.Name} is taking off. Best Wishes..!");
+//}
+//public void land()
+//{
+//    Console.WriteLine($"{this.Name} is Landing at the 4th runway..! ");
+//}
+
+//    public void showAircraftDetails()
+//    {
+//        Console.WriteLine($"{this.Name} {this.AirLine}  is Landing at the 4th runway..! ");
+//    }
+
+
+//}
+
+
+
+//OOPs (Object Oriented Programming)
+
+// REUSABILITY (AIK CODE BAR BAR ISTEMAL KRNA)
+// WELL STRUCTURED CODE
+// BEST FOR LARGE SYSTEMS
+// EASY MAINTENANCE
+// EASY TO UNDERSTAND
+// EASY TO SCALE
+
+
+//Pillars of OOP
+
+//1. INHERITANCE
+//2. ABSTRACTION
+//3. ENCAPSULATION
+//4. POLYMORPHISM
+
+
+//it is an approach to code cleaner and better.
+//readable
+//reusable
+//optimize
+//proper structure of the code is maintained.
+
+
+
+//Main Pillars of OOP
+
+//1.Interitance
+
+//i.Single level inheritance  Vehicle -> Car
+// ii . Multi level inheritance  Vehicle -> Car -> Ecar
+// iii. Heirarchical inheritance Vehicle ->Car , Vehicle-> Bike
+// iv. Multiple inheritance (Interface) 
+// v. Hybrid inheritance    Vehicle -> CAR , Vehicle -> Car -> Ecar, Car-> Ecar
+
+//2. Polymorphism (many forms)
+
+// Method Overloading
+// Method Overriding  (Inheritance)
+
+//3. Abstraction  -- DATA HIDING (Abstract CLasses/ Interfaces)
+//4. Encapsulation
+
+
+
+////Inheritance
+//Vehicle abc = new Vehicle("AAZ-789", "Metallic grey");
+//abc.Run();
+
+Vehicle myVehicle = new Vehicle("KKD-4351", "Metallic Grey");
+myVehicle.Run();
+
+
+
+Car mercedez = new Car("TZ-8908", "Black", "Mercedez", "Benz C-Class", 20000000);
+mercedez.Run();
+mercedez.Drfit();
+//mercedez.Run(300);
+
+
+Car supra = new Car("A-0001", "Red", "Toyota", "Supra 2019", 8000000);
+Console.WriteLine(supra.model);
+supra.Run();
+//supra.Run(50);
+//supra.Run("100 KM/HR");
+
+supra.Drfit();
+
+
+//// Parent class | Base Class | Super Class
+public class Vehicle
+{
+    public string regNo;
+    public string color;
+
+    //constructor
+
+    public Vehicle(string regno, string color)
+    {
+        this.regNo = regno;
+        this.color = color;
+    }
+    public void Run()
+    {
+        Console.WriteLine($"{this.regNo} vehicle started running");
+    }
+}
+
+
+
+//// Child class | Derived Class | Sub Class
+///
+public class Car : Vehicle
 {
 
-    string[] test = (item.ToString()).Split(",");// ["[username" ," harisnaseer24]"]
+    public string brand;
+    public string model;
+    public int price;
 
-    string key = test[0].Trim('[');
+    public Car(string regno, string color, string brand, string model, int price) : base(regno, color)
+    {
+        this.brand = brand;
+        this.model = model;
+        this.price = price;
+    }
 
-    string value = test[1].Trim(']');
-    //Console.WriteLine(key);
-    //Console.WriteLine(value);
-    Console.WriteLine($"The property is : {key} and  value is : {value}");//interpolation
+
+    public void Drfit()
+    {
+        Console.WriteLine($"{this.brand} {this.model} is drifting.");
+    }
+
+    ////method overriding
+    //public void Run()
+    //{
+    //    Console.WriteLine($"{this.brand} {this.model}  started running...!!!!");
+    //}
+
+
+    ////method overloading
+    //public void Run(int speed)
+    //{
+    //    Console.WriteLine($"{this.brand} {this.model} {this.regNo} started running at {speed} MPH.");
+    //}
+
+
+    //public void Run(string speed)
+    //{
+    //    Console.WriteLine($" {this.model} started running at {speed}.");
+    //}
 
 }
 
+
+
+//# Create a User class with some properties like (username, email, age) and methods like login,logout, show_details
+//# Create an Admin class inheriting User class having additional property role ="admin", phone.
+//# admin have access to additional methods like showProduct, addProducts, editProducts .
+//# Override the method login in which message should be "Admin is logged in"
+//# create objects for user and admin also call all the methods.
 
 
 

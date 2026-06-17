@@ -1304,47 +1304,51 @@
 
 
 
-//enums
+////enums
 //Implicit typecasting int --> double 8--> 8.0
+
 //Explicit typecasting double --> int  8.823473472327474-> 8  // data loss 
 
 //int j = 4;
 
 
-//double b = j;
+//double b = j;  // 4.0  Implicit
+
 //Console.WriteLine(j);
 //Console.WriteLine(b);
 
 //double j = 4.946735346563485687434786;
 
 
-//int b =    (int) j; 
+//int b = (int)j;
 
 
 //Console.WriteLine(j);
 //Console.WriteLine(b);
 
+
+
 //Console.WriteLine($"{pakBatters.Fakhar} has jersey no {(int)pakBatters.Fakhar}");
 
-//int num = 46;
+//int num = 56;
 //switch (num)
 //{
-//    case (int)pakBatters.Fakhar:
-//        Console.WriteLine("Fakhar Zaman");
-//        break;
+//case (int)pakBatters.Fakhar:
+//Console.WriteLine("Fakhar Zaman");
+//break;
 
-//    case (int)pakBatters.Babar:
-//        Console.WriteLine("Babar Azam");
-//        break;
-//    case (int)pakBatters.Farhan:
-//        Console.WriteLine("Sahibzada Farhan");
-//        break;
-//    case (int)pakBatters.Rizwan:
-//        Console.WriteLine("M. Rizwan");
-//        break;
-//    default:
-//        Console.WriteLine("No one");
-//        break;
+//case (int)pakBatters.Babar:
+//Console.WriteLine("Babar Azam");
+//break;
+//case (int)pakBatters.Farhan:
+//Console.WriteLine("Sahibzada Farhan");
+//break;
+//case (int)pakBatters.Rizwan:
+//Console.WriteLine("M. Rizwan");
+//break;
+//default:
+//Console.WriteLine("No one");
+//break;
 //}
 //enum pakBatters
 //{
@@ -1354,7 +1358,7 @@
 //    Farhan = 34
 //}
 
-
+//events and delegates
 
 
 //namespaces : a collection of related classes and sub namespaces.
@@ -1363,15 +1367,15 @@
 
 //using Indexers;
 
-using System;
-
-using T3;
+//using System;
 
 //using T3;
 
-Tax a = new Tax();
-a.PayTax(4500);
-Console.WriteLine(a.amount);
+//using T3;
+
+//Tax a = new Tax();
+//a.PayTax(4500);
+//Console.WriteLine(a.amount);
 
 //using TaxManagementSystem;
 
@@ -1417,6 +1421,25 @@ Console.WriteLine(a.amount);
 //    Console.WriteLine(item);
 //}
 
+
+//public class fruits
+//{
+//    public string[] fruitNames = new string[5];
+
+//    public string this[int i]
+//    {
+//        get
+//        {
+//            // fruitNames[3] = 4th value
+//            return fruitNames[i];
+//        }
+//        set
+//        { // fruitNames[3] = "abc"
+//            fruitNames[i] = value;
+//        }
+
+//    }
+//}
 //Records 
 
 //User ahmed = new User();
@@ -1429,7 +1452,7 @@ Console.WriteLine(a.amount);
 //haris.name = "Ahmed Hassan";
 
 //Console.WriteLine(ahmed);// User
-//Console.WriteLine(ahmed == haris);// False
+//Console.WriteLine(ahmed == haris);
 
 //User1 talha = new User1();
 //talha.id = 2;
@@ -1458,35 +1481,35 @@ Console.WriteLine(a.amount);
 
 // Function/ Lambda expression
 
-Console.WriteLine("=== LAMBDA EXPRESSION ===");
+//Console.WriteLine("=== LAMBDA EXPRESSION ===");
 
 // Lambda expression assigned to a built-in delegate
-Func<int, int, int> multiply = (a, b) => a * b;
+//Func<int, int, int> multiply = (a, b) => a * b;
 
-int lambdaResult = multiply(5, 6); //30
-Console.WriteLine($"Lambda Result: {lambdaResult}");
+//int lambdaResult = multiply(5, 6); //30
+//Console.WriteLine($"Lambda Result: {lambdaResult}");
 
-Console.WriteLine();
+//Console.WriteLine();
 
 
 //Console.WriteLine("=== LINQ LAMBDA QUERY ===");
 //Language  Integrated query
 
-int[] numbers = { 1, 2, 3, 4, 5, 6 ,7};
+//int[] numbers = { 1, 2, 3, 4, 5, 6 ,7};
 
 // Filter even numbers and multiply by 10
-var oddNumbers = numbers
-    .Where(n => n % 2 != 0)  //{1,3,5,7}
-    .Select(n => n * 10)
-    
-    ;
+//var oddNumbers = numbers
+//    .Where(n => n % 2 != 0)  //{1,3,5,7}
+//    .Select(n => n * 10)
 
-foreach (var n in oddNumbers)
-{
-    Console.WriteLine(n);
-}
+//;
 
-Console.WriteLine();
+//foreach (var n in oddNumbers)
+//{
+//    Console.WriteLine(n);
+//}
+
+//Console.WriteLine();
 
 
 
